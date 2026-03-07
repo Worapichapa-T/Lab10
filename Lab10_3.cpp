@@ -28,4 +28,10 @@ void DisplayData(struct Books CBook){
 
 
 
+//ทดสอบรันโปรแกรมและเขียนผลลัพท์พร้อมอธิบายโปรแกรม
+//void DisplayData(struct Books CBook) คือ ฟังก์ชันสำหรับแสดงข้อมูลหนังสือ โดยรับพารามิเตอร์เป็นตัวแปรโครงสร้าง struct Books
+//พารามิเตอร์ที่รับเข้ามา struct Books CBook
+
+
+
 
